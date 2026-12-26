@@ -1,0 +1,28 @@
+/* Motion inside the drawn clips. Shared by the page and by the recording of the video. */
+.clip svg { display: block; width: 100%; height: 100%; }
+.clip g { transform-box: fill-box; transform-origin: center; }
+.clip .egg { animation: egg 1.7s cubic-bezier(.3, 0, .6, 1) infinite; }
+.clip .pan { transform-origin: 100% 50%; animation: pan 1.7s infinite; }
+.clip .flames { transform-origin: 50% 100%; animation: flames .28s steps(2) infinite; }
+.clip .tail { transform-origin: 100% 100%; animation: tail 1.6s ease-in-out infinite alternate; }
+.clip .cat-eyes { animation: stare 4s infinite; }
+.clip .paw { transform-origin: 0 50%; animation: paw 4s infinite; }
+.clip .mug { animation: mug 4s infinite; }
+.clip .player { transform-origin: 50% 100%; animation: player 3s infinite; }
+.clip .ball { animation: ball 3s infinite; }
+.clip .shelf { transform-origin: 10% 50%; animation: shelf 4s infinite; }
+.clip .plant { animation: slide 4s infinite; }
+.clip .screw { animation: screw 4s linear infinite; }
+@keyframes egg { 0%, 12% { transform: none; } 50% { transform: translateY(-150px) rotate(180deg); } 88%, 100% { transform: rotate(360deg); } }
+@keyframes pan { 0%, 100% { transform: none; } 8% { transform: rotate(7deg); } 20% { transform: none; } 88% { transform: translateY(5px); } }
+@keyframes flames { to { transform: scaleY(1.35); } }
+@keyframes tail { from { transform: rotate(-9deg); } to { transform: rotate(14deg); } }
+@keyframes stare { 0%, 40% { transform: none; } 46%, 48% { transform: scaleY(.1); } 54%, 100% { transform: none; } }
+@keyframes paw { 0%, 12% { transform: translateX(-14px); } 20%, 24% { transform: translateX(2px); } 32%, 40% { transform: translateX(-4px); } 56%, 66% { transform: translateX(26px); } 80%, 100% { transform: translateX(-14px); } }
+@keyframes mug { 0%, 16% { transform: translateX(-20px); } 22%, 48% { transform: translateX(-8px); } 58% { transform: translateX(22px) rotate(14deg); } 72%, 96% { transform: translate(42px, 190px) rotate(150deg); opacity: 1; } 97%, 100% { transform: translate(-20px, 0); opacity: 0; } }
+@keyframes player { 0%, 12% { transform: rotate(-4deg); } 20% { transform: rotate(10deg); } 40%, 100% { transform: none; } }
+@keyframes ball { 0%, 18% { transform: none; } 42% { transform: translate(-84px, -236px) scale(.62) rotate(300deg); } 66%, 94% { transform: translate(-150px, 30px) scale(.9) rotate(-200deg); opacity: 1; } 95%, 100% { transform: none; opacity: 0; } }
+@keyframes shelf { 0%, 30% { transform: none; } 36% { transform: rotate(3deg); } 40%, 52% { transform: rotate(2deg); } 60%, 92% { transform: rotate(17deg); } 100% { transform: none; } }
+@keyframes slide { 0%, 60% { transform: none; } 74%, 92% { transform: translateX(34px) rotate(4deg); } 100% { transform: none; } }
+@keyframes screw { from { transform: translate(-50px, 390px); } to { transform: translate(300px, 390px) rotate(1080deg); } }
+@media (prefers-reduced-motion: reduce) { .clip g { animation: none !important; } }

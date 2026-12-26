@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potatron, the robot that watches Shorts with you</title>
+<meta name="description" content="A small robot for your browser. It sits next to YouTube Shorts, reads the comments and has something to say about every clip.">
+<meta property="og:title" content="Don't scroll alone.">
+<meta property="og:description" content="Potatron is a small robot that watches Shorts with you.">
+<meta property="og:image" content="https://nluisgabriel.github.io/potatron/media/share.png">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/clips.css">
+</head>
+<body>
+<a class="skip" href="#film">Skip to the video</a>
+<header class="room">
+  <div class="top">
+    <a class="brand" href="index.html"><img src="media/icon.svg" alt="">Potatron</a>
+    <nav aria-label="Main">
+      <a href="#film">Video</a>
+      <a href="#wardrobe">Wardrobe</a>
+      <a href="#inside">No AI</a>
+      <a href="#questions">Questions</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+  <div class="pitch">
+    <h1>Don't scroll alone.</h1>
+    <p>Potatron is a small robot for your browser. It sits next to YouTube Shorts, reads the comments and has something to say about every clip.</p>
+    <div>
+      <a class="get" href="https://microsoftedge.microsoft.com/addons/detail/ldnonmpjjojmdgbidfdlgdfhnpbdaeob">Add Potatron to Edge</a>
+      <p class="get-note" role="status"></p>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="couch"><div class="back"></div></div>
+    <div class="talk" role="log" aria-label="What Potatron says"></div>
+    <div class="bot"></div>
+    <div class="set">
+      <div class="channels" role="tablist" aria-label="Pick a clip"></div>
+      <div class="phone"></div>
+    </div>
+    <div class="seat"></div>
+    <p class="dent">This side is yours.</p>
+  </div>
+</header>
+
+<main>
+  <section class="floor band film" id="film">
+    <div>
+      <h2>Half a minute on the couch</h2>
+      <p>You scroll, it keeps up. It says what it thinks, finds a comment worth reading out and answers that too.</p>
+      <p>Under all of it sits a verdict on you. Cooking clips can make you a Smoke Alarm Regular. Football can make you a Referee Hater. If it's wrong, press the name and tell it.</p>
+    </div>
+    <figure>
+      <video src="media/potatron.mp4" poster="media/potatron.jpg" muted loop playsinline controls preload="metadata" aria-label="Potatron commenting on four drawn clips"></video>
+      <figcaption>The real panel, next to clips and comments we made up for this page.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wardrobe band" id="wardrobe">
+    <h2>It dresses up for you</h2>
+    <p>Every clip you watch together counts, and every rank gives it something new to wear. Skipped days cost nothing. It just waits on the couch.</p>
+    <div class="closet">
+      <div class="now" aria-live="polite"></div>
+      <div class="rail" role="tablist" aria-label="Ranks"></div>
+    </div>
+  </section>
+
+  <section class="verdict band">
+    <div>
+      <h2>Then it tells everyone what you are</h2>
+      <p>32 kinds of scroller, from Theoretical Chef to Prank Witness. Save yours as a picture and send it to the friend who is clearly worse.</p>
+    </div>
+    <img src="media/verdict.png" width="1080" height="1080" loading="lazy" alt="A picture saved from Potatron: 'I watched Shorts with Potatron. Its verdict: Theoretical Chef.' with 50% cooking, 30% gaming and 20% animals.">
+  </section>
+
+  <section class="band inside" id="inside">
+    <h2>There is no AI in this robot</h2>
+    <div>
+      <h3>It has a word list and a big mouth</h3>
+      <p>Potatron looks for words it knows in the title and the comments, then picks a line from a long list of jokes. No chatbot and no model. That's also why it gets about one clip in five wrong.</p>
+    </div>
+    <div>
+      <h3>What you watch stays with you</h3>
+      <p>Your rank, your time and your verdicts are saved in your browser. There's no account, and we don't have a server to send them to. The details are on the <a href="privacy.html">privacy page</a>.</p>
+    </div>
+  </section>
+
+  <section class="band asked" id="questions">
+    <h2>Fair questions</h2>
+    <details><summary>Does it work on my phone?</summary><p>No. It lives in Microsoft Edge on a computer, on youtube.com/shorts.</p></details>
+    <details><summary>What does it cost?</summary><p>Nothing.</p></details>
+    <details><summary>Can I make it stop talking?</summary><p>Yes. The speech bubble on its card mutes it. The cross closes it until the next clip, and the switch in the extension's menu turns it off. You can also drag it somewhere else.</p></details>
+    <details><summary>Does it block ads?</summary><p>No. When an ad comes up it goes quiet and waits, like the rest of us.</p></details>
+    <details><summary>Will it read me something awful from the comments?</summary><p>It skips insults, spam, politics and comments about serious illness. The filter is a word list, so something can still slip through. It can't check what is inside a GIF.</p></details>
+    <details><summary>Is it made by YouTube?</summary><p>No. Potatron has nothing to do with YouTube or Google.</p></details>
+  </section>
+</main>
+
+<section class="last" id="install">
+  <h2>There's room on the couch</h2>
+  <div>
+    <a class="get" href="https://microsoftedge.microsoft.com/addons/detail/ldnonmpjjojmdgbidfdlgdfhnpbdaeob">Add Potatron to Edge</a>
+    <p class="get-note" role="status"></p>
+  </div>
+  <div class="couch"><div class="back"></div></div>
+  <div class="bot"></div>
+  <div class="seat"></div>
+</section>
+
+<footer>
+  <p>Potatron is an independent extension. YouTube is a trademark of Google LLC.</p>
+  <a href="privacy.html">Privacy policy</a>
+</footer>
+<script src="js/robot.js"></script>
+<script src="js/clips.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
